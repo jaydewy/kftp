@@ -7,7 +7,7 @@ discounts, extras, payments, check-ins, and operational reports.
 ## Technology
 
 - Ruby 3.3.11
-- Rails 7.1
+- Rails 7.2
 - MySQL/MariaDB
 - Puma
 - Hotwire (Turbo and Stimulus)
@@ -61,7 +61,7 @@ discounts, extras, payments, check-ins, and operational reports.
    bin/rails server
    ```
 
-   Visit `http://localhost:3000`.
+   Visit `http://localhost:3000`.All emails 
 
 Development email previews are handled with Letter Opener. Local email and
 other development behavior can be configured in `config/environments/development.rb`.
@@ -113,7 +113,7 @@ The root route is the reservation index.
 ## Deployment
 
 The project uses Capistrano. The main branch and RVM Ruby `ruby-3.3.11` are
-configured in `config/deploy.rb`.
+configured in `config/deploy.rb`.All emails 
 
 Before deploying, ensure SSH access and RVM are configured on the target
 server, and provide the linked files listed in `config/deploy.rb`:
